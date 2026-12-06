@@ -1,0 +1,40 @@
+Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI)
+
+An Applied Research Program for Growing Method Intelligence in Temporal, Multi-Subject, and Competitive Environments
+
+Authors: Sizhe Tan & GPT-Obot
+Version: v0.1.0 | December 2026
+License: Apache-2.0
+
+RESEARCH DESCRIPTION
+
+Can an intelligent system learn not only to recognize market patterns, but also to discover, challenge, qualify, revise and evolve the methods by which those patterns become actionable hypotheses?
+
+MI-SESI proposes a specification-first applied research program that uses financial markets as a demanding laboratory for growing method intelligence. Rather than prescribing a particular trading strategy, it investigates how reusable methods can emerge from temporal observations, human knowledge, structural comparison, independent validation and residual-driven evolution in a changing, multi-subject environment.
+
+The proposed architecture integrates multi-granularity Market Events and Event Sentences; X–Y normalization and structural sensitivity analysis; metric perspectives, CCC and Differential Trees; Euclidean encoding for candidate retrieval followed by native structural verification; and separate representations of triggering patterns, triggering zones and impact trajectories. Two-Ways CCC organizes supporting and opposing evidence without treating missing evidence as zero opposition. Human-inherited, autonomously discovered and hybrid methods enter a common candidate space and face the same independent qualification requirements.
+
+Nine logical Brain Units connect event representation, sentence discovery, structural organization, encoding and localization, method discovery and proposal, evidence and falsification, execution and independent validation, method intelligence archiving, and method evolution. Versioned Method SOS records and Constrained Delta Evolution (CDE) support traceable branching, suspension, revalidation and reuse. LLMs contribute semantic exploration, hypothesis generation and method proposals, while explicit contracts and independent validation govern qualification.
+
+Market patterns are treated as potential products of both environmental processes and adaptive market participants. Companion information and subject-intervention evidence are introduced progressively through residual localization. Behavioral inference is distinguished from actor identification, intent attribution and legal judgment. Temporal evidence boundaries, execution costs, uncertainty and abstention are integral to the research design.
+
+The program opens four major research directions:
+
+1. Normalization Intelligence and Structural Sensitivity Analysis (NISSA): controlled perturbation experiments, protected structural distinctions and learnable normalization actions.
+2. Adversarial and Competitive Method Intelligence (ACMI): inverse behavioral inference, competitive method decay and residual-driven adaptation.
+3. LLM Scaling versus Structured Method Learning: controlled comparisons of discovery, falsification, reuse and cumulative research cost under comparable resource budgets.
+4. AI Geometrics: bidirectional transfer of selected method-learning contracts between temporal market environments and spatial geological exploration, with independent domain validation.
+
+The planned initial research collection comprises 12 papers, 8 specifications, 8 bottom-up examples, 6 extensions, 7 research-governance documents and 12 architecture figures. Five staged MVPs provide a graduation-project pathway, with MVP-2 proposed as the minimum complete method-learning demonstration. Ten testable hypotheses and six candidate Relay Pieces invite independent investigation and falsification.
+
+RESEARCH STATUS
+
+Version 0.1.0 is a proposed specification-first research release. Its present evidence consists of architectural arguments and synthetic laboratory illustrations (E0–E1). Integrated runtime conformance, independent historical validation and prospective replication remain open (E2–E4). No profitability, production readiness or comparative superiority is claimed. The work is a research program, not investment advice or a live trading service.
+
+COLLECTIVE LEARNING INVITATION
+
+Researchers and engineering teams are invited to contribute bounded experiments, alternative baselines, counterexamples, conformance tests, reusable methods and independent replications. Negative findings are valuable research assets. The objective is not to preserve a particular trading method, but to grow the intelligence that discovers, challenges, qualifies and evolves methods.
+
+Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence
+
+Keywords: Market Informetrics; Structural Intelligence; Growing Method Intelligence; Method Learning; Event Sentence Language; Normalization Intelligence; Metric Space; Two-Ways CCC; Differential Trees; Constrained Delta Evolution; Structural Localization; Iterative Falsification; Competitive Intelligence; Subject Intervention; Language Scaling; Method Transfer; Collective Learning.
