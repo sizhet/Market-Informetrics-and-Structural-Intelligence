@@ -105,7 +105,7 @@ Trees are views over evidence, not exclusive ownership of observations. The same
 
 ![Metric CCC and differential-tree organization](../figures/Fig-004-Metric-CCC-and-Differential-Tree-Organization.png)
 
-*Figure 4 (planned). Native relations, candidate CCCs and differential-tree views; the diagram represents the proposed architecture, not empirical clusters.*
+*Figure 4. Native relations, candidate CCCs and differential-tree views; the diagram represents the proposed architecture, not empirical clusters.*
 
 ## 8. Node, link and trajectory intelligence
 

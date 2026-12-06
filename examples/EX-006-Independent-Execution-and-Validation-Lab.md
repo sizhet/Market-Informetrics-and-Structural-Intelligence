@@ -337,7 +337,7 @@ The fixture does not model actual market data, short selling, order books, sprea
 - [SPEC-007 — Execution and Independent Validation](../specs/SPEC-007-Execution-and-Independent-Validation.md)
 - [SPEC-008 — Residual Localization and BU Interfaces](../specs/SPEC-008-Residual-Localization-and-BU-Interfaces.md)
 - [EX-005 — Two-Ways Triggering Method Learning](EX-005-Two-Ways-Triggering-Method-Learning.md)
-- [EX-007 — Subject Intervention and Method Branching](EX-007-Subject-Intervention-and-Method-Branching.md) (planned)
-- [Falsification Protocol](../research/FALSIFICATION-PROTOCOL.md) (planned)
+- [EX-007 — Subject Intervention and Method Branching](EX-007-Subject-Intervention-and-Method-Branching.md) 
+- [Falsification Protocol](../research/FALSIFICATION-PROTOCOL.md) 
 
 **Execution produces evidence; independent validation evaluates it; qualification governs its use. Failure remains a source of method intelligence, not a license to trade.**

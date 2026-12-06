@@ -319,6 +319,6 @@ The XYNSI and AMSIL synthetic laboratories can proceed in parallel with engineer
 
 ## 9. Research governance and relay
 
-Maintain H01–H10 as stable identifiers. Extension-local hypotheses refine rather than replace them. Link evidence to the corresponding EV records in Claims and Evidence. Future governance documents (planned in this release sequence): `BASELINES-AND-RELATED-WORK.md`, `OPEN-RESIDUALS-AND-RELAY.md`, `MVP-VALIDATION-ROADMAP.md`, and `FALSIFICATION-PROTOCOL.md`.
+Maintain H01–H10 as stable identifiers. Extension-local hypotheses refine rather than replace them. Link evidence to the corresponding EV records in Claims and Evidence. Future governance documents: `BASELINES-AND-RELATED-WORK.md`, `OPEN-RESIDUALS-AND-RELAY.md`, `MVP-VALIDATION-ROADMAP.md`, and `FALSIFICATION-PROTOCOL.md`.
 
 The goal is not to protect SI from falsification. It is to make comparative advantages, failures and boundaries explicit enough to become reusable method intelligence. A better competing architecture is a research result and a potential source of IBMT and DGML-IFL relay.

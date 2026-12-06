@@ -274,7 +274,7 @@ Evidence and branch fixtures: PASS
 
 The means are percentage points per eligible synthetic episode, not portfolio returns. Different coverage means that comparing means alone is insufficient: a full validation must include opportunity count, exposure, costs, risk and matched baselines. The P1 discovery improvement and challenge deterioration are intentionally constructed to demonstrate selection risk. They do not estimate the prevalence of such failures.
 
-## 12. Three-path comparative experiment (planned)
+## 12. Three-path comparative experiment 
 
 Extend the laboratory into a chronological market-data experiment with three discovery arms:
 
@@ -327,7 +327,7 @@ Potential relays include active imitation of other human patterns, native discov
 - [SPEC-006 — Trading Method SOS and Lifecycle](../specs/SPEC-006-Trading-Method-SOS-and-Lifecycle.md)
 - [SPEC-007 — Execution and Independent Validation](../specs/SPEC-007-Execution-and-Independent-Validation.md)
 - [SPEC-008 — Residual Localization and BU Interfaces](../specs/SPEC-008-Residual-Localization-and-BU-Interfaces.md)
-- [EX-005 — Two-Ways Triggering Method Learning](EX-005-Two-Ways-Triggering-Method-Learning.md) (planned)
+- [EX-005 — Two-Ways Triggering Method Learning](EX-005-Two-Ways-Triggering-Method-Learning.md) 
 - [IBMT — Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer)
 - [DGML-IFL — Dynamic Growing Method Learning](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization)
 

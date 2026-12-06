@@ -232,7 +232,7 @@ Explicit residuals include unknown training exposure, incomplete resource accoun
 - [EX-008 — End-to-End Laboratory](../examples/EX-008-End-to-End-Growing-Method-Intelligence-Lab.md)
 - [EXT-003 — Inverse Subject Intelligence](EXT-003-Adversarial-Market-and-Inverse-Subject-Intelligence.md)
 - [EXT-004 — Competitive Method Decay](EXT-004-Competitive-Method-Decay-and-Reflexivity.md)
-- [EXT-006 — Cross-Domain Relay](EXT-006-Cross-Domain-Relay-to-AI-Geometrics.md) (planned)
+- [EXT-006 — Cross-Domain Relay](EXT-006-Cross-Domain-Relay-to-AI-Geometrics.md) 
 - [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [MET](https://github.com/sizhet/Method-Evolution-and-Transfer), [IBMT](https://github.com/sizhet/Imitation-Based-Method-Transfer), and [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence) — related author research programs, not independent empirical corroboration.
 
 A candidate RP-003 may develop the benchmark harness, resource ledger, protected task generators and preregistered comparative experiments. Its designation and scope remain provisional. The main MI-SESI repository retains the research question and interface requirements without attempting to reproduce large-scale model training.

@@ -48,7 +48,7 @@ Event correspondence precedes within-event numerical alignment. A warping algori
 
 ![X–Y normalization and sensitivity intelligence](../figures/Fig-003-XY-Normalization-and-Sensitivity-Intelligence.png)
 
-*Figure 003 (planned release illustration): the three planes and the proposed sensitivity feedback loop.*
+*Figure 003: the three planes and the proposed sensitivity feedback loop.*
 
 ## 4. Action records, costs and residuals
 

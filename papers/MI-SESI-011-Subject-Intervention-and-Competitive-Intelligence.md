@@ -123,7 +123,7 @@ Observed deviation
 
 ![Subject intervention and method branching](../figures/Fig-010-Subject-Intervention-and-Method-Branching.png)
 
-*Figure 10 (planned): Intervention detection initiates investigation, not automatic qualification.*
+*Figure 10: Intervention detection initiates investigation, not automatic qualification.*
 
 A branch may modify the applicability predicate, trigger confirmation, impact expectation, normalization policy, or risk-control interface. The parent Method SOS remains immutable in the registry; its operational state may be suspended. Candidate branches receive new versioned identities and retain lineage. Failed branches remain evidence assets. Rollback restores an earlier configuration only if it remains independently eligible for use.
 
@@ -243,7 +243,7 @@ Explicit residuals include latent subject non-identifiability, correlated eviden
 
 This paper fixes the market-domain interface for a future independent research program, **Adversarial and Competitive Method Intelligence (ACMI)**. Its broader scope may include multi-subject security, business competition, games, robotics and adaptive AI systems. ASSI, SSI and SSICR provide conceptual antecedents within the SI research program; DGML-IFL and CDE supply the method-learning and constrained-evolution direction. These relationships are research lineage, not empirical confirmation.
 
-Related repository assets (planned for this release):
+Related repository assets:
 
 - [MI-SESI-010 — Residual-Driven Method Evolution](MI-SESI-010-Residual-Driven-Method-Evolution.md)
 - [SPEC-006 — Trading Method SOS and Lifecycle](../specs/SPEC-006-Trading-Method-SOS-and-Lifecycle.md)

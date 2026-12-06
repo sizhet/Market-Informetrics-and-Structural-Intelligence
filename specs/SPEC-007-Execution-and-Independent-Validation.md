@@ -379,9 +379,9 @@ Related documents:
 - [SPEC-004 — Triggering Pattern and Impact Contract](SPEC-004-Triggering-Pattern-and-Impact-Contract.md)
 - [SPEC-005 — Two-Ways Evidence and Confidence](SPEC-005-Two-Ways-Evidence-and-Confidence.md)
 - [SPEC-006 — Trading Method SOS and Lifecycle](SPEC-006-Trading-Method-SOS-and-Lifecycle.md)
-- [SPEC-008 — Residual Localization and BU Interfaces](SPEC-008-Residual-Localization-and-BU-Interfaces.md) (planned)
-- [EX-006 — Independent Execution and Validation Lab](../examples/EX-006-Independent-Execution-and-Validation-Lab.md) (planned)
-- [Falsification Protocol](../research/FALSIFICATION-PROTOCOL.md) (planned)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
+- [SPEC-008 — Residual Localization and BU Interfaces](SPEC-008-Residual-Localization-and-BU-Interfaces.md) 
+- [EX-006 — Independent Execution and Validation Lab](../examples/EX-006-Independent-Execution-and-Validation-Lab.md) 
+- [Falsification Protocol](../research/FALSIFICATION-PROTOCOL.md)
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
 **Qualification is earned by independent evidence, not by discovery confidence, retrospective profit or architectural sophistication.**

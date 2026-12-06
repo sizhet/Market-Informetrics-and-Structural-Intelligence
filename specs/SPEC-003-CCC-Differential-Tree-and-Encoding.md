@@ -368,7 +368,7 @@ Compare native exhaustive retrieval, tree-assisted native retrieval, vector-only
 
 Open residuals include CCC construction semantics across perspectives, directional embedding distortion, prototype coverage, incremental stability, scalable native audits and the optimal division of intelligence among vectors, nodes and links. These are research openings, not established capabilities.
 
-**Related repository assets (planned where not yet generated):**
+**Related repository assets:**
 
 - [SPEC-004 — Triggering Pattern and Impact Contract](SPEC-004-Triggering-Pattern-and-Impact-Contract.md)
 - [SPEC-005 — Two-Ways Evidence and Confidence](SPEC-005-Two-Ways-Evidence-and-Confidence.md)

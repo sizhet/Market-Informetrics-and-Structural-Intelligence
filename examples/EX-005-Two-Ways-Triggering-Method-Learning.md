@@ -298,8 +298,8 @@ The six records do not establish reliable statistical estimates. The challenge i
 - [SPEC-007 — Execution and Independent Validation](../specs/SPEC-007-Execution-and-Independent-Validation.md)
 - [SPEC-008 — Residual Localization and BU Interfaces](../specs/SPEC-008-Residual-Localization-and-BU-Interfaces.md)
 - [EX-003 — Pattern CCC and Two-Phase Search](EX-003-Pattern-CCC-and-Two-Phase-Search.md)
-- [EX-006 — Independent Execution and Validation Lab](EX-006-Independent-Execution-and-Validation-Lab.md) (planned)
-- [Fig-007 — Two-Ways CCC and Method Qualification](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png) (planned)
+- [EX-006 — Independent Execution and Validation Lab](EX-006-Independent-Execution-and-Validation-Lab.md) 
+- [Fig-007 — Two-Ways CCC and Method Qualification](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png) 
 - [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence) and [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization).
 
 **Core invariant:** Opposition is not merely a penalty to confidence. It is an independently callable source of method discovery, constrained evolution and falsification. Neither reduced opposition nor a favorable score substitutes for independent qualification.

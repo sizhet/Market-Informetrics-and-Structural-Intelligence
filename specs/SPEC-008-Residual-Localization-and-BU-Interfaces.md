@@ -213,7 +213,7 @@ Compare price-only and augmented candidates under matched evaluation protocols a
 
 ![Residual-driven information integration](../figures/Fig-009-Residual-Driven-Information-Integration.png)
 
-*Figure 009 (planned): Residual-driven progressive information integration.*
+*Figure 009: Residual-driven progressive information integration.*
 
 ## 11. Subject intelligence plugin contract
 
@@ -238,7 +238,7 @@ Concrete identity attribution requires independent lawful evidence sufficient fo
 
 ![Subject intervention and branching](../figures/Fig-010-Subject-Intervention-and-Method-Branching.png)
 
-*Figure 010 (planned): Intervention discovery, localization, falsification and candidate branching.*
+*Figure 010: Intervention discovery, localization, falsification and candidate branching.*
 
 ## 12. Integrated orchestration and reference algorithm
 
@@ -272,7 +272,7 @@ The default discovery calling path is BU-01 → 02 → 03 → 04 (optional) → 
 
 ![Nine-BU growing method intelligence loop](../figures/Fig-011-Nine-BU-Growing-Method-Intelligence-Loop.png)
 
-*Figure 011 (planned): Integrated calling and feedback loop.*
+*Figure 011 : Integrated calling and feedback loop.*
 
 ## 13. Validation isolation, stopping and audit
 

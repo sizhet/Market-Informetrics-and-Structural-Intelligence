@@ -32,7 +32,7 @@ The notation `<triggering pattern> [triggering zone] <impact zone>` denotes logi
 
 ![Triggering Pattern, Zone and Impact](../figures/Fig-006-Triggering-Pattern-Zone-and-Impact.png)
 
-*Figure 006 (planned): three temporal structures, online evidence boundary, supporting and opposing outcomes, and local evolution paths.*
+*Figure 006: three temporal structures, online evidence boundary, supporting and opposing outcomes, and local evolution paths.*
 
 ## 3. Triggering Pattern intelligence
 

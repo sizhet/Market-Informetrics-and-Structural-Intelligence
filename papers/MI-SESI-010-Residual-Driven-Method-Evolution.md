@@ -101,7 +101,7 @@ The MVP begins with a single price series. Additional information should enter t
 
 ![Residual-driven information integration](../figures/Fig-009-Residual-Driven-Information-Integration.png)
 
-*Figure 009 (planned): Progressive integration of companion information through residual localization, candidate plugins and independent validation.*
+*Figure 009: Progressive integration of companion information through residual localization, candidate plugins and independent validation.*
 
 A plugin declares its source, observation and availability timestamps, alignment rules, missing-data behavior, cost and permitted use. Its incremental contribution is tested against a price-only baseline and plausible alternative explanations. A plugin may be retained, restricted to a branch, rejected or left unresolved. Later research may also permit proactive discovery from companion streams; the initial residual-first policy is a resource-control choice, not a universal law.
 

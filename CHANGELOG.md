@@ -10,7 +10,7 @@ This document records changes to the research architecture, proposed specificati
 
 No subsequent version is announced. Before tagging the initial release, complete the packaging and consistency checks listed below. Record the actual release date and DOI after publication.
 
-## [0.1.0] — December 2026 (planned initial release)
+## [0.1.0] — December 2026
 
 **Release type:** Specification-First Research Release  
 **Research status:** Proposed architecture and contracts; synthetic laboratory examples; integrated runtime and independent market validation pending.

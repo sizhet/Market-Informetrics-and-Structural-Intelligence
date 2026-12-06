@@ -342,7 +342,7 @@ Related work within this repository:
 - [MI-SESI-004 — Metric Distance and Structural Organization](../papers/MI-SESI-004-Metric-Distance-and-Structural-Organization.md)
 - [MI-SESI-005 — CCC Encoding and Two-Phase Localization](../papers/MI-SESI-005-CCC-Encoding-and-Two-Phase-Localization.md)
 - [EX-002 — XY Normalization and Sensitivity Lab](EX-002-XY-Normalization-and-Sensitivity-Lab.md)
-- [EX-004 — Traditional Pattern Imitation and Falsification](EX-004-Traditional-Pattern-Imitation-and-Falsification.md) (planned)
+- [EX-004 — Traditional Pattern Imitation and Falsification](EX-004-Traditional-Pattern-Imitation-and-Falsification.md) 
 - [SPEC-008 — Residual Localization and BU Interfaces](../specs/SPEC-008-Residual-Localization-and-BU-Interfaces.md)
 
 **Closing principle:** Encoding calls intelligence; native evidence verifies the call; residuals guide the evolution of both planes. Neither proximity nor structural membership alone establishes trading utility.

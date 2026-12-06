@@ -74,7 +74,7 @@ The initial MI-SESI research prioritizes opposition and applicability control. L
 
 ![Residual-driven information integration](../figures/Fig-009-Residual-Driven-Information-Integration.png)
 
-*Figure 009 (planned): Native baseline, residual localization, selective companion calling, independent falsification and reversible integration.*
+*Figure 009: Native baseline, residual localization, selective companion calling, independent falsification and reversible integration.*
 
 ## 4. Residual localization before information expansion
 
@@ -302,7 +302,7 @@ These are proposed testable hypotheses, not registered empirical findings. Befor
 
 MVP-0 retains native-only evidence and a residual ledger. MVP-1 organizes supporting and opposing structural populations. MVP-2 introduces candidate lineage and independent validation. MVP-3 audits encoding coverage. MVP-4 adds the companion plugin and selective calling policy. Earlier stages may use synthetic companion fixtures for interface testing without claiming full MVP-4 implementation.
 
-Suggested implementation entry: `implementation/plugins/companion_information/` (planned). Start with a deterministic as-of join, one benchmark or volatility stream, explicit missingness, and one bounded applicability delta. Avoid building a universal data platform before the minimal experiment is falsifiable.
+Suggested implementation entry: `implementation/plugins/companion_information/`. Start with a deterministic as-of join, one benchmark or volatility stream, explicit missingness, and one bounded applicability delta. Avoid building a universal data platform before the minimal experiment is falsifiable.
 
 | Test | Expected behavior |
 |---|---|

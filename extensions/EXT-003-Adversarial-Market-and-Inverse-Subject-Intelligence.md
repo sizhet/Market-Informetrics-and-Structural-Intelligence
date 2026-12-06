@@ -269,8 +269,8 @@ Explicit residuals: realistic observation and simulator models; identifiability 
 - [EX-007 — Subject Intervention and Method Branching](../examples/EX-007-Subject-Intervention-and-Method-Branching.md)
 - [EXT-001 — Normalization Intelligence and Sensitivity Research](EXT-001-Normalization-Intelligence-and-Sensitivity-Research.md)
 - [EXT-002 — Residual-Driven Companion Information Integration](EXT-002-Residual-Driven-Companion-Information-Integration.md)
-- [EXT-004 — Competitive Method Decay and Reflexivity](EXT-004-Competitive-Method-Decay-and-Reflexivity.md) (planned)
-- Figure 010 — Subject Intervention and Method Branching (planned).
+- [EXT-004 — Competitive Method Decay and Reflexivity](EXT-004-Competitive-Method-Decay-and-Reflexivity.md) 
+- Figure 010 — Subject Intervention and Method Branching.
 
 A market method is not evaluated in a timeless numerical paradise. Its applicability depends on the environment, observation policy, execution conditions and behavior of other intelligent subjects. Inverse intelligence is useful precisely when it can improve the governance of methods while respecting what cannot be inferred.
 

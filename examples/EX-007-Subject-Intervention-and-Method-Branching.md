@@ -325,11 +325,11 @@ Extend the fixture to independently generated multi-agent streams with allocatio
 
 - [EX-005 — Two-Ways Triggering Method Learning](EX-005-Two-Ways-Triggering-Method-Learning.md)
 - [EX-006 — Independent Execution and Validation](EX-006-Independent-Execution-and-Validation-Lab.md)
-- [EX-008 — End-to-End Growing Method Intelligence](EX-008-End-to-End-Growing-Method-Intelligence-Lab.md) (planned)
+- [EX-008 — End-to-End Growing Method Intelligence](EX-008-End-to-End-Growing-Method-Intelligence-Lab.md) 
 - [SPEC-006 — Trading Method SOS](../specs/SPEC-006-Trading-Method-SOS-and-Lifecycle.md)
 - [SPEC-007 — Independent Validation](../specs/SPEC-007-Execution-and-Independent-Validation.md)
-- [EXT-003 — Adversarial Market and Inverse Subject Intelligence](../extensions/EXT-003-Adversarial-Market-and-Inverse-Subject-Intelligence.md) (planned)
-- [EXT-004 — Competitive Method Decay and Reflexivity](../extensions/EXT-004-Competitive-Method-Decay-and-Reflexivity.md) (planned)
+- [EXT-003 — Adversarial Market and Inverse Subject Intelligence](../extensions/EXT-003-Adversarial-Market-and-Inverse-Subject-Intelligence.md) 
+- [EXT-004 — Competitive Method Decay and Reflexivity](../extensions/EXT-004-Competitive-Method-Decay-and-Reflexivity.md) 
 
 **Subject intelligence should first improve the governance of method applicability, uncertainty and failure. Attribution and qualification require their own independent evidence.**
 
