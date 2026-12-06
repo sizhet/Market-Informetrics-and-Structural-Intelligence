@@ -267,4 +267,13 @@ See [CITATION.cff](CITATION.cff) and `zenodo.json` for release metadata. Add the
 
 Contributions are welcome in the form of independent implementations, strong baselines, reproducible experiments, counterexamples, specification corrections, sensitivity laboratories and cross-domain relays. A failed hypothesis with localized evidence can be more useful than an unsupported success claim.
 
+---
+
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **The objective is not to preserve a particular trading method. It is to grow the intelligence that discovers, challenges, qualifies and evolves methods.**

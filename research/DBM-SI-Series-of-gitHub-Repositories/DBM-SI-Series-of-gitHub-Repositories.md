@@ -380,5 +380,8 @@
 104. Comparative Intelligence of CCC Encoding and Word Encoding (CICWE) - \
     From Shared Euclidean Representations to In-Situ Growing Node, Link, and Functionally Distributed Intelligence. \
     Repository: https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding
-    
+
+105. Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI) - \
+    An Applied Research Program for Growing Method Intelligence in Temporal, Multi-Subject, and Competitive Environments. \
+    Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence    
     
