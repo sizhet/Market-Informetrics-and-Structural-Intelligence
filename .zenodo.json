@@ -1,0 +1,45 @@
+{
+  "title": "Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI)",
+  "description": "<p>Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI) is a specification-first applied research program for growing method intelligence in temporal, multi-subject, and competitive environments. It uses market information as a research testbed for event-language representation, X–Y normalization, metric-based structural organization, CCC encoding and two-phase localization, triggering-pattern discovery, Two-Ways CCC evidence, independent execution and validation, and residual-driven method evolution. The proposed architecture integrates human method inheritance, autonomous discovery, subject-intervention analysis, and competitive adaptation through nine logical Brain Units. The initial release contains research papers, proposed specifications, synthetic laboratory examples, extensions, and research-governance documents. It does not establish live trading performance, profitability, integrated runtime conformance, or empirical superiority. Future research includes normalization sensitivity analysis, adversarial and competitive method intelligence, comparative LLM scaling experiments, and cross-domain method transfer to AI Geometrics.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "keywords": [
+    "Structural Intelligence",
+    "Market Informetrics",
+    "Growing Method Intelligence",
+    "Method Learning",
+    "Event Sentence Language",
+    "Normalization Intelligence",
+    "Metric Space",
+    "Two-Ways CCC",
+    "Differential Trees",
+    "Constrained Delta Evolution",
+    "Structural Localization",
+    "Independent Validation",
+    "Iterative Falsification",
+    "Competitive Intelligence",
+    "Subject Intervention",
+    "Language Scaling",
+    "Method Transfer",
+    "Collective Learning",
+    "Specification-First Research"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
