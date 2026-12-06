@@ -40,7 +40,7 @@ flowchart TD
 
 ![Multi-granularity Event Sentence Language](../figures/Fig-002-Multi-Granularity-Event-Sentence-Language.png)
 
-*Figure 2. Planned illustration of multi-granularity representation and overlapping sentence construction. The diagram describes a proposed architecture, not measured performance.*
+*Figure 2. Illustration of multi-granularity representation and overlapping sentence construction. The diagram describes a proposed architecture, not measured performance.*
 
 The transformation is not necessarily lossless. Instead, it must be evidence-preserving: every derived object retains a reference to the native observations, definition version and transformation history needed to inspect what was omitted.
 
@@ -233,7 +233,7 @@ A future Relay may study transferable Event vocabularies and segmentation method
 
 ## 16. Related repository assets
 
-The following relative links identify planned companion assets in the v0.1.0 repository; they become active as those files are generated.
+The following relative links identify companion assets in the v0.1.0 repository; they become active as those files are generated.
 
 - [MI-SESI-001 — Introduction and Research Positioning](MI-SESI-001-Introduction-and-Research-Positioning.md)
 - [MI-SESI-003 — XY Normalization and Structural Alignment](MI-SESI-003-XY-Normalization-and-Structural-Alignment.md)

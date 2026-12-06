@@ -26,7 +26,7 @@ For each candidate, freeze the outcome contract before evaluating its designated
 
 ![Proposed Two-Ways CCC and method qualification architecture](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png)
 
-*Figure 7. Supporting and opposing evidence drive candidate discovery and falsification; independent validation controls qualification. Planned figure.*
+*Figure 7. Supporting and opposing evidence drive candidate discovery and falsification; independent validation controls qualification.*
 
 Four related structural roles are proposed:
 
@@ -181,7 +181,7 @@ MVP implementation should begin with one instrument, one granularity, fixed pers
 
 ## 16. Related specifications, examples and relay
 
-Internal links below refer to the planned v0.1.0 repository assets; some may not yet exist during staged generation.
+Internal links below refer to the v0.1.0 repository assets; some may not yet exist during staged generation.
 
 - [MI-SESI-004 — Metric Distance and Structural Organization](MI-SESI-004-Metric-Distance-and-Structural-Organization.md)
 - [MI-SESI-005 — CCC Encoding and Two-Phase Localization](MI-SESI-005-CCC-Encoding-and-Two-Phase-Localization.md)

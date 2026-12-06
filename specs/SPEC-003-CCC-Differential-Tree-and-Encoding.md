@@ -381,6 +381,4 @@ Open residuals include CCC construction semantics across perspectives, direction
 
 ![Encoding and two-phase localization](../figures/Fig-005-Encoding-and-Two-Phase-Localization.png)
 
-*Figures 4 and 5 are planned architectural illustrations, not empirical results.*
-
 **Closing principle:** Euclidean encoding accelerates the calling of structural intelligence; native relations and evidence determine the admissibility of the call. Both the organization and the calling method remain subject to independent falsification and controlled evolution.

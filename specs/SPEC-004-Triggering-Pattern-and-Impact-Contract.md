@@ -24,7 +24,7 @@ Every fitted definition MUST declare training snapshot, fit cutoff and availabil
 
 ![Three-part temporal model](../figures/Fig-006-Triggering-Pattern-Zone-and-Impact.png)
 
-*Planned Figure 006: structural recognition, triggering conditions, subsequent impact and local evolution.*
+*Figure 006: structural recognition, triggering conditions, subsequent impact and local evolution.*
 
 ## 3. Triggering Pattern definition
 
@@ -363,7 +363,5 @@ Open residuals include ambiguous landmarks, asynchronous companion observations,
 - [EX-005 — Two-Ways Triggering Method Learning](../examples/EX-005-Two-Ways-Triggering-Method-Learning.md)
 - [EX-006 — Independent Execution and Validation Lab](../examples/EX-006-Independent-Execution-and-Validation-Lab.md)
 - [EXT-006 — Cross-Domain Relay to AI Geometrics](../extensions/EXT-006-Cross-Domain-Relay-to-AI-Geometrics.md)
-
-Planned links become active as repository assets are generated. The temporal contract may be adapted to other domains through explicit observation, action and outcome interfaces, not by assuming that temporal and spatial structures are equivalent.
 
 **Recognition is not triggering; triggering is not execution; execution is not qualification. Each transition requires its own evidence and contract.**

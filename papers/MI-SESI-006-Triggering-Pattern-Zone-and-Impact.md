@@ -199,7 +199,7 @@ Open residuals include identifiability of mechanisms, nonstationarity, rare even
 - [EX-006 — Independent Execution and Validation Lab](../examples/EX-006-Independent-Execution-and-Validation-Lab.md)
 - [EXT-002 — Residual-Driven Companion Information Integration](../extensions/EXT-002-Residual-Driven-Companion-Information-Integration.md)
 
-Related research foundations: [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [MET](https://github.com/sizhet/Method-Evolution-and-Transfer), and [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence). Future Relay may generalize temporal trigger–impact structures to industrial monitoring, robotics and spatial indicator–outcome structures in AI Geometrics, subject to domain-specific validation. Links to planned repository assets become active as those assets are generated.
+Related research foundations: [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [MET](https://github.com/sizhet/Method-Evolution-and-Transfer), and [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence). Future Relay may generalize temporal trigger–impact structures to industrial monitoring, robotics and spatial indicator–outcome structures in AI Geometrics, subject to domain-specific validation. Links to repository assets become active as those assets are generated.
 
 ## 17. Conclusion
 

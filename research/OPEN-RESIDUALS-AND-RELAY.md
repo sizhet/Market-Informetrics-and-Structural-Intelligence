@@ -284,7 +284,7 @@ The dependency graph encodes initial evidence prerequisites only. Reciprocal lea
 
 Stop or defer a research branch when protected evidence is exhausted, required data cannot be lawfully obtained, an integrity defect invalidates the protocol, a budget is reached, or the next probe cannot distinguish the remaining explanations at reasonable cost. Record the reason, partial results, uncertainty and reopening conditions. Do not convert a stopped experiment into a successful one through retrospective threshold changes.
 
-The release should retain failed methods, unknown results, negative transfer and unresolved attribution alongside successful fixtures. Report E0–E1 evidence accurately. The next [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) will define stage-specific engineering gates, and the [Falsification Protocol](FALSIFICATION-PROTOCOL.md) will define challenge and evidence disposition procedures. These two links and the relay navigation link are planned assets in the agreed release structure.
+The release should retain failed methods, unknown results, negative transfer and unresolved attribution alongside successful fixtures. Report E0–E1 evidence accurately. The next [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) will define stage-specific engineering gates, and the [Falsification Protocol](FALSIFICATION-PROTOCOL.md) will define challenge and evidence disposition procedures. These two links and the relay navigation link are assets in the agreed release structure.
 
 ## 12. Conclusion
 

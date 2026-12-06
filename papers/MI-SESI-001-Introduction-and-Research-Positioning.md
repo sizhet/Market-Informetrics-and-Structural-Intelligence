@@ -139,7 +139,7 @@ These are logical responsibilities, not mandatory deployment boundaries or a str
 
 ![Proposed MI-SESI overview](../figures/Fig-001-Market-Informetrics-Overview.png)
 
-*Figure 1. Planned architecture illustration; conceptual, not an implementation or empirical result.*
+*Figure 1. Architecture illustration; conceptual, not an implementation or empirical result.*
 
 A Method SOS is a proposed versioned structural object with a UTN identity, source, applicability perspective, normalization policy, triggering structure, impact channel, evidence, execution rules, validation history, residuals, and parent/branch references. Its lifecycle distinguishes candidate, under-validation, qualified, suspended, branched, and retired states. Qualification is conditional and revocable. A changed method must not inherit its parent's qualification automatically.
 
@@ -261,7 +261,7 @@ The repository boundary follows a retrieval-oriented principle: retain applicati
 
 ## 16. Reading and implementation paths
 
-The following links refer to planned companion assets in the v0.1.0 repository and may not resolve until those assets are generated.
+The following links refer to companion assets in the v0.1.0 repository and may not resolve until those assets are generated.
 
 | Purpose | Companion document |
 |---|---|

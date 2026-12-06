@@ -360,6 +360,4 @@ The initial implementation may use a single process and local immutable records;
 - [EXT-002 — Residual-Driven Companion Information Integration](../extensions/EXT-002-Residual-Driven-Companion-Information-Integration.md), [EXT-003 — Adversarial Market and Inverse Subject Intelligence](../extensions/EXT-003-Adversarial-Market-and-Inverse-Subject-Intelligence.md), [EXT-004 — Competitive Method Decay and Reflexivity](../extensions/EXT-004-Competitive-Method-Decay-and-Reflexivity.md)
 - [Implementation entry](../implementation/README.md), [Falsification protocol](../research/FALSIFICATION-PROTOCOL.md)
 
-Links to later assets and figures are planned repository references. The shared residual and BU calling contracts are candidates for relay to NISSA, ACMI and AI Geometrics; domain-specific observation, execution and validation contracts remain separate.
-
 **A residual becomes reusable intelligence only through traceable localization, competing evidence, constrained change and independent verification. A growing system must preserve what it has learned without granting itself the authority to declare every change successful.**

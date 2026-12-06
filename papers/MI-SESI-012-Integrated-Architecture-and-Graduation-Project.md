@@ -219,4 +219,4 @@ The graduation project succeeds as a research program by making its hypotheses t
 
 **Navigation:** [Previous paper](MI-SESI-011-Subject-Intervention-and-Competitive-Intelligence.md) · [Repository contents](../CONTENTS.md) · [First specification](../specs/SPEC-001-Market-Event-and-Event-Sentence.md)
 
-*Relative links to specifications, figures and other planned assets follow the agreed v0.1.0 repository structure and become active as those assets are generated.*
+*Relative links to specifications, figures and other assets follow the agreed v0.1.0 repository structure and become active as those assets are generated.*

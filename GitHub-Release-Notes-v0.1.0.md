@@ -71,7 +71,7 @@ A failed gate prevents qualification; insufficient evidence produces an inconclu
 
 ## 6. Research assets
 
-The planned v0.1.0 inventory comprises 69 files, including the license:
+The v0.1.0 inventory comprises 69 files, including the license:
 
 | Asset category | Count |
 |---|---:|

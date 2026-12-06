@@ -118,7 +118,7 @@ Before release, verify Fig-003 axis semantics (X=time, Y=amplitude), Fig-007 ind
 
 ## 9. Implementation and relay
 
-| Planned asset | Responsibility |
+| Asset | Responsibility |
 |---|---|
 | `implementation/README.md` | Proposed implementation layout, contracts, tests and staged acceptance. |
 | `relay/README.md` | Candidate relay packages and return-relay requirements. |

@@ -197,7 +197,7 @@ The proposed NISSA and ACMI programs may investigate normalization and competiti
 
 MI-SESI proposes to preserve the history of failed and successful methods as an evolving intelligence resource, rather than continually replacing one opaque optimized model with another. Whether this architecture improves learning efficiency or market performance remains an empirical question.
 
-Related repository documents (links to planned assets become active as the repository is assembled):
+Related repository documents:
 
 - [MI-SESI-007 — Two-Ways CCC and Method Discovery](MI-SESI-007-Two-Ways-CCC-and-Method-Discovery.md)
 - [MI-SESI-009 — Execution, Validation and Method Qualification](MI-SESI-009-Execution-Validation-and-Method-Qualification.md)

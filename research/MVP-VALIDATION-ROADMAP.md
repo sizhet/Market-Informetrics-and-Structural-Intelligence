@@ -246,7 +246,7 @@ Register maximum candidate count, compute/time budget, branching depth, plugin c
 - Scaling versus Structured Method Learning: H09, matched-resource comparison and persistent registry economics. See [EXT-005](../extensions/EXT-005-LLM-Scaling-versus-Structured-Method-Learning.md).
 - AI Geometrics: H10, receiving-domain contracts, native spatial verification and independent qualification. See [EXT-006](../extensions/EXT-006-Cross-Domain-Relay-to-AI-Geometrics.md).
 
-These laboratories may proceed independently. Their results return as versioned methods, counterexamples, interfaces and residuals, not automatic changes to qualified market methods. Follow [open residuals and relay](OPEN-RESIDUALS-AND-RELAY.md). The proposed implementation directory and falsification protocol will be documented in the planned `implementation/README.md` and `research/FALSIFICATION-PROTOCOL.md`.
+These laboratories may proceed independently. Their results return as versioned methods, counterexamples, interfaces and residuals, not automatic changes to qualified market methods. Follow [open residuals and relay](OPEN-RESIDUALS-AND-RELAY.md). The proposed implementation directory and falsification protocol will be documented in `implementation/README.md` and `research/FALSIFICATION-PROTOCOL.md`.
 
 ## 15. Release and graduation acceptance
 

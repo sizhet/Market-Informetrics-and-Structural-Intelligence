@@ -74,7 +74,7 @@ MI-SESI proposes three logical control planes: X alignment, Y alignment and X–
 
 ![X–Y normalization and sensitivity intelligence](../figures/Fig-003-XY-Normalization-and-Sensitivity-Intelligence.png)
 
-*Figure 003. Proposed architecture; illustration planned for this release, not experimental evidence.*
+*Figure 003. Proposed architecture; illustration for this release, not experimental evidence.*
 
 ## 6. Transformation cost and residual-aware comparison
 
@@ -214,7 +214,7 @@ NISSA — *Normalization Intelligence and Structural Sensitivity Analysis* — i
 - [MI-SESI-011 — Subject Intervention and Competitive Intelligence](MI-SESI-011-Subject-Intervention-and-Competitive-Intelligence.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md) — especially H02.
 
-These relative links follow the planned v0.1.0 repository structure and may remain unresolved until the corresponding assets are generated.
+These relative links follow the v0.1.0 repository structure and may remain unresolved until the corresponding assets are generated.
 
 CCC research concerns how different objects can participate in shared structural intelligence. Normalization Intelligence concerns how those objects become eligible for such participation, which differences may be tolerated, and where that eligibility ends. Its proposed value is not the elimination of differences, but the intelligent selection of differences to eliminate, preserve or investigate.
 

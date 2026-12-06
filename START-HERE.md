@@ -183,8 +183,6 @@ Use [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md) to choose a
 
 For a contribution, record the target claim or method revision, scope, reproducible inputs, protocol, observed result, uncertainty, counterevidence, and remaining residual. Avoid reporting synthetic outcomes as historical or prospective market results.
 
-The following navigation assets are planned for the completed release: `CONTENTS.md` (complete inventory), `GLOSSARY.md` (terminology), `FIGURE-INDEX.md` (figure references), `FUTURE-DIRECTIONS.md` (research roadmap), `RELAY-INVITATION.md` (handoff guidance), `implementation/README.md` (engineering entry), and `relay/README.md` (relay entry). They are listed as planned here rather than linked before creation. Figure labels must be reconciled with the specifications before release; the specifications govern if a draft illustration differs.
-
 ## 9. Where to go next
 
 If you have only one question, choose the shortest path that answers it. If you intend to implement, start with MVP-0. If you intend to challenge the research, begin with the claims registry and a strong baseline. If you intend to extend it, start with an explicit residual rather than an unbounded feature list.

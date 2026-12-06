@@ -356,6 +356,4 @@ Open research includes optimal action composition, sensitivity under regime chan
 - [Fig-003 — XY Normalization and Sensitivity Intelligence](../figures/Fig-003-XY-Normalization-and-Sensitivity-Intelligence.png)
 - [Fig-004 — Metric CCC and Differential Tree Organization](../figures/Fig-004-Metric-CCC-and-Differential-Tree-Organization.png)
 
-Some linked assets are planned for subsequent generation in v0.1.0. The logical schemas, numerical fixtures and conformance requirements are proposed engineering contracts, not implemented or empirically validated results.
-
 **Normalize selectively, compare explicitly, preserve evidence, and qualify independently.**

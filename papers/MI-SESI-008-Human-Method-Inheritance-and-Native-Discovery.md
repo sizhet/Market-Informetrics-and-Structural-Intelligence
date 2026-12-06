@@ -38,7 +38,7 @@ A historical method may contain useful representation intelligence even when its
 
 ![Human-seeded and native method discovery](../figures/Fig-008-Human-Seeded-and-Native-Method-Discovery.png)
 
-*Figure 008. Proposed convergence of three discovery paths into common qualification and growing method intelligence. Figure asset planned for this release.*
+*Figure 008. Proposed convergence of three discovery paths into common qualification and growing method intelligence. Figure asset for this release.*
 
 | Path | Initial source | Discovery mechanism |
 |---|---|---|
@@ -208,6 +208,6 @@ Open residuals include source-aware exploration allocation, quantitative measure
 - [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence)
 - [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence)
 
-Internal links and figure references identify planned v0.1.0 assets; their availability depends on repository assembly. External repository links identify conceptual research lineage, not independent empirical validation.
+Internal links and figure references identify v0.1.0 assets; their availability depends on repository assembly. External repository links identify conceptual research lineage, not independent empirical validation.
 
 **Closing principle:** Inherit methods without inheriting unvalidated confidence; inherit language without inheriting its boundaries; inherit structures with the freedom to reorganize them; inherit experience with the obligation to falsify it independently.

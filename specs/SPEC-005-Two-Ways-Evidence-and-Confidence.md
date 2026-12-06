@@ -27,7 +27,7 @@ These roles reference SPEC-003 CCCs and SPEC-004 channels rather than redefine t
 
 ![Two-Ways CCC and method qualification](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png)
 
-*Planned Figure 007: evidence organization, candidate discovery and independent qualification.*
+*Figure 007: evidence organization, candidate discovery and independent qualification.*
 
 ## 3. Outcome contract
 

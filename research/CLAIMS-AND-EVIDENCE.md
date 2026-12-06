@@ -178,7 +178,7 @@ Permitted release wording: “proposes,” “specifies,” “illustrates in a 
 
 ## 11. Companion governance documents
 
-The following planned companion documents divide governance responsibilities; their links are intended for the complete release:
+The following companion documents divide governance responsibilities; their links are intended for the complete release:
 
 - [STRUCTURAL-CLAIMS-REGISTRY.md](STRUCTURAL-CLAIMS-REGISTRY.md): granular claim identities, scope and lifecycle.
 - [TESTABLE-HYPOTHESES.md](TESTABLE-HYPOTHESES.md): experimental endpoints and falsification conditions.

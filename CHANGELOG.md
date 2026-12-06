@@ -83,7 +83,7 @@ A failed gate prevents qualification; insufficient evidence produces an inconclu
 
 ### Added — Research assets
 
-The planned initial release inventory is 69 files, including the license. The following counts describe the intended release package, not an assertion that every file has passed final packaging checks.
+The initial release inventory is 69 files, including the license. The following counts describe the intended release package, not an assertion that every file has passed final packaging checks.
 
 | Asset group | Count | Scope |
 |---|---:|---|

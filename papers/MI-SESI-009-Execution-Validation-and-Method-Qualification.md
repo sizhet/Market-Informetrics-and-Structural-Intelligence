@@ -25,7 +25,7 @@ BU-05 proposes a Trigger–Impact Method; BU-06 organizes supporting and opposin
 
 The proposer must not choose evaluation windows, costs, thresholds or excluded observations after seeing the protected results. An LLM may explain a validation report but may not override its qualification decision. A failed candidate remains an intelligence asset with a failure record, not a qualified trading method.
 
-![Planned qualification architecture](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png)
+![Qualification architecture](../figures/Fig-007-Two-Ways-CCC-and-Method-Qualification.png)
 
 ## 3. Candidate Method SOS and frozen contract
 
@@ -232,6 +232,6 @@ Each stage is independently stoppable and auditable. The first release does not 
 - [Falsification Protocol](../research/FALSIFICATION-PROTOCOL.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links to future assets are planned repository-relative references. Relay opportunities include execution-model sensitivity, independent qualification services, competitive method decay, and cross-domain qualification contracts for AI Geometrics. The transferable object is the validation method and evidence governance, not a presumed equivalence between market replay and geological field validation.
+Links to future assets are repository-relative references. Relay opportunities include execution-model sensitivity, independent qualification services, competitive method decay, and cross-domain qualification contracts for AI Geometrics. The transferable object is the validation method and evidence governance, not a presumed equivalence between market replay and geological field validation.
 
 **A method is not qualified because it has been discovered. It is qualified only within the boundaries established by independent evidence, executable conditions and explicit falsification.**

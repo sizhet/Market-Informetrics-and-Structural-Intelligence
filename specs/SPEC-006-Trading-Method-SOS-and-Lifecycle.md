@@ -330,6 +330,6 @@ Open residuals include cross-registry UTN resolution, canonical serialization in
 - [EX-008 — End-to-End Growing Method Intelligence Lab](../examples/EX-008-End-to-End-Growing-Method-Intelligence-Lab.md)
 - [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization) and [IBMT](https://github.com/sizhet/Imitation-Based-Method-Transfer)
 
-Planned figure: [Fig-011 — Nine-BU Growing Method Intelligence Loop](../figures/Fig-011-Nine-BU-Growing-Method-Intelligence-Loop.png). Future Relay may develop a Growing Trading Method Registry and transfer the domain-independent lifecycle kernel to AI Geometrics. Planned links resolve as the repository is completed.
+- Figure: [Fig-011 — Nine-BU Growing Method Intelligence Loop](../figures/Fig-011-Nine-BU-Growing-Method-Intelligence-Loop.png). 
 
 **Method intelligence may be inherited, accumulated and evolved; qualification must remain independently earned, explicitly scoped and continuously governed.**

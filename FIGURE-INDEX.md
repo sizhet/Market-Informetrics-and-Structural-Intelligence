@@ -9,7 +9,7 @@
 
 ## 1. Purpose and authority
 
-This index is the canonical navigation and editorial checklist for the twelve planned architecture figures. The figures explain the research design; they are not empirical evidence, executable specifications, or proof of trading performance. In case of disagreement, the versioned specifications and evidence protocols control. See [GLOSSARY](GLOSSARY.md), [CONTENTS](CONTENTS.md), [README](README.md) and [Claims and Evidence](research/CLAIMS-AND-EVIDENCE.md).
+This index is the canonical navigation and editorial checklist for the twelve architecture figures. The figures explain the research design; they are not empirical evidence, executable specifications, or proof of trading performance. In case of disagreement, the versioned specifications and evidence protocols control. See [GLOSSARY](GLOSSARY.md), [CONTENTS](CONTENTS.md), [README](README.md) and [Claims and Evidence](research/CLAIMS-AND-EVIDENCE.md).
 
 All twelve draft images have been generated. Their current source filenames are not yet the canonical repository filenames. The paths below are intended destinations, not assertions that the files have already been placed there. No draft image is embedded in this index before editorial acceptance.
 

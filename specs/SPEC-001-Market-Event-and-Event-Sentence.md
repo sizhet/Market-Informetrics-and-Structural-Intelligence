@@ -245,6 +245,4 @@ Open research includes segmentation sensitivity, rare-event preservation, optima
 - [EXT-002 — Residual-Driven Companion Information Integration](../extensions/EXT-002-Residual-Driven-Companion-Information-Integration.md)
 - [Fig-002 — Multi-Granularity Event Sentence Language](../figures/Fig-002-Multi-Granularity-Event-Sentence-Language.png)
 
-Companion assets not yet generated are planned relative links. Field names and logical interfaces in this document are proposed v0.1.0 contracts; executable schemas and test harnesses remain implementation work.
-
 **Conformance before runtime; native evidence before interpretation; representation evolution before uncontrolled abstraction.**

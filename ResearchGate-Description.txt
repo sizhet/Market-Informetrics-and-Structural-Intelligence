@@ -25,7 +25,7 @@ The program opens four major research directions:
 3. LLM Scaling versus Structured Method Learning: controlled comparisons of discovery, falsification, reuse and cumulative research cost under comparable resource budgets.
 4. AI Geometrics: bidirectional transfer of selected method-learning contracts between temporal market environments and spatial geological exploration, with independent domain validation.
 
-The planned initial research collection comprises 12 papers, 8 specifications, 8 bottom-up examples, 6 extensions, 7 research-governance documents and 12 architecture figures. Five staged MVPs provide a graduation-project pathway, with MVP-2 proposed as the minimum complete method-learning demonstration. Ten testable hypotheses and six candidate Relay Pieces invite independent investigation and falsification.
+The initial research collection comprises 12 papers, 8 specifications, 8 bottom-up examples, 6 extensions, 7 research-governance documents and 12 architecture figures. Five staged MVPs provide a graduation-project pathway, with MVP-2 proposed as the minimum complete method-learning demonstration. Ten testable hypotheses and six candidate Relay Pieces invite independent investigation and falsification.
 
 RESEARCH STATUS
 

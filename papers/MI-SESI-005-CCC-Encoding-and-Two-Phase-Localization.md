@@ -30,7 +30,7 @@ A general dissimilarity may be asymmetric, incomplete or non-Euclidean. A single
 
 ![Proposed encoding and two-phase localization architecture](../figures/Fig-005-Encoding-and-Two-Phase-Localization.png)
 
-*Figure 005. Auxiliary encoding calls candidates; native verification determines structural eligibility. Feedback from both phases drives encoding evolution. Planned illustration.*
+*Figure 005. Auxiliary encoding calls candidates; native verification determines structural eligibility. Feedback from both phases drives encoding evolution. Illustration.*
 
 ## 3. Encoding targets and identity
 
@@ -215,7 +215,7 @@ The MVP should first establish native retrieval, then introduce encoding as an o
 
 Conceptual lineage: [Metric Space CCC Words Encoding and Applications](https://github.com/sizhet/Metric-Space-CCC-Words-Encoding-and-Applications), [Dynamic-Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), and [Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer). These are research antecedents, not empirical validation of MI-SESI. The related CICWE research direction motivates the division of encoding responsibilities among node and link intelligence.
 
-A future AI Geometrics adapter may use spatial or stratigraphic structural relations in place of temporal market relations. The transferable object is the two-phase calling and verification contract, not the market-specific embedding or distance thresholds. Related planned files and figures are linked according to the v0.1.0 repository structure.
+A future AI Geometrics adapter may use spatial or stratigraphic structural relations in place of temporal market relations. The transferable object is the two-phase calling and verification contract, not the market-specific embedding or distance thresholds. Related files and figures are linked according to the v0.1.0 repository structure.
 
 ## Conclusion
 
