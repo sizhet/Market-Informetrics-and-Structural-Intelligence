@@ -259,9 +259,10 @@ Suggested citation (pre-DOI):
 
 > Tan, S., & GPT-Obot. (2026). *Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI)* (v0.1.0). Specification-first research release.
 
-Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence (intended repository location).
+Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence.
 
-See [CITATION.cff](CITATION.cff) and `zenodo.json` for release metadata. Add the actual archival DOI after issuance; no DOI is asserted here. The proposed repository license is Apache-2.0; third-party data, publications and software retain their respective licenses.
+See [CITATION.cff](CITATION.cff) and
+[.zenodo.json](.zenodo.json) for release metadata.
 
 ## 14. Invitation to collective learning
 

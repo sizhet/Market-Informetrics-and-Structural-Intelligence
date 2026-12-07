@@ -4,7 +4,7 @@
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0 | December 2026  
 **Status:** Specification-first research release preparation  
-**License:** Apache-2.0 (intended release license)
+**License:** Apache-2.0
 
 ## 1. Navigation and inventory
 
