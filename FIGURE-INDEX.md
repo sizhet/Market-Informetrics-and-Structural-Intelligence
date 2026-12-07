@@ -342,16 +342,6 @@ The following names must be preserved in Fig-001 and Fig-011 and wherever BU ide
 
 BU-08 may be invoked before and after BU-07; this does not create a tenth BU.
 
-### Architecture-First Figure Placement
-
-CICWE adopts an architecture-first illustration convention. Composite conceptual and architectural figures may be placed near the beginning of relevant papers, specifications, and extensions to provide an integrated visual perspective before detailed textual exploration.
-
-The suggested insertion locations in this index identify conceptual associations rather than mandatory physical placement.
-
-Algorithm-specific, experimental, and calculation-oriented illustrations may instead be placed within the corresponding sections when local context improves readability.
-
-Figures remain explanatory and non-normative. The corresponding specifications and explicitly declared research contracts take precedence over simplified visual representations.
-
 ## 5. Canonical qualification legend
 
 See [SPEC-007](specs/SPEC-007-Execution-and-Independent-Validation.md). All seven gates must pass for admission; a failed gate yields failure, and insufficient evidence without a failed gate yields an inconclusive decision.
