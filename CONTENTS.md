@@ -17,17 +17,17 @@ Use [README.md](README.md) for positioning and [START-HERE.md](START-HERE.md) fo
 | [README.md](README.md) | Overview and research positioning | Draft available |
 | [START-HERE.md](START-HERE.md) | Reader-oriented calling paths | Draft available |
 | [CONTENTS.md](CONTENTS.md) | Complete asset index (this document) | Draft available |
-| `GLOSSARY.md` | Terminology and concept alignment | Pending assembly |
-| `FIGURE-INDEX.md` | Figure placement and interpretation | Pending assembly |
-| `FUTURE-DIRECTIONS.md` | Research agenda | Pending assembly |
-| `RELAY-INVITATION.md` | Collective learning invitation | Pending assembly |
-| `CHANGELOG.md` | Release history | Pending assembly |
-| `CITATION.cff` | Citation metadata | Pending assembly |
-| `LICENSE` | Apache-2.0 license, copied locally | Pending assembly |
-| `zenodo.json` | Zenodo deposit metadata; rename to .zenodo.json locally if required | Pending assembly |
-| `GitHub-Release-Notes-v0.1.0.md` | Release scope and limitations | Pending assembly |
-| `ResearchGate-Description.txt` | ResearchGate description | Pending assembly |
-| `MI-SESI-v0.1.0-ResearchGate-Overview.pdf` | Research overview PDF | Pending assembly |
+| `GLOSSARY.md` | Terminology and concept alignment | Draft available |
+| `FIGURE-INDEX.md` | Figure placement and interpretation | Draft available |
+| `FUTURE-DIRECTIONS.md` | Research agenda | Draft available |
+| `RELAY-INVITATION.md` | Collective learning invitation | Draft available |
+| `CHANGELOG.md` | Release history | Draft available |
+| `CITATION.cff` | Citation metadata | Draft available |
+| `LICENSE` | Apache-2.0 license, copied locally | Draft available |
+| `.zenodo.json` | Zenodo deposit metadata; rename to .zenodo.json locally if required | Draft available |
+| `GitHub-Release-Notes-v0.1.0.md` | Release scope and limitations | Draft available |
+| `ResearchGate-Description.txt` | ResearchGate description | Draft available |
+| `MI-SESI-v0.1.0-ResearchGate-Overview.pdf` | Research overview PDF | Draft available |
 
 ## 3. Papers — research foundations
 

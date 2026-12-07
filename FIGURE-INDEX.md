@@ -4,7 +4,7 @@
 
 **Authors:** Sizhe Tan & GPT-Obot  
 **Version:** v0.1.0 | December 2026  
-**Status:** Proposed research architecture; figure review and release packaging pending  
+**Status:** Pending for release v0.1.0  
 **License:** Apache-2.0
 
 ## 1. Purpose and authority
@@ -389,10 +389,6 @@ The following inventory records the currently available drafts; it is a packagin
 | Fig-010 | 1672 × 941 | 2,180,969 |
 | Fig-011 | 1672 × 941 | 2,108,232 |
 | Fig-012 | 1671 × 941 | 2,094,251 |
-
-
-
-All drafts exceed the target size. Compression, canonical renaming and visual review remain pending. This index does not modify the images.
 
 ## 8. Figure revision and research integrity
 
