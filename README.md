@@ -264,6 +264,8 @@ Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelli
 See [CITATION.cff](CITATION.cff) and
 [.zenodo.json](.zenodo.json) for release metadata.
 
+DOI: 10.5281/zenodo.24917690
+
 ## 14. Invitation to collective learning
 
 Contributions are welcome in the form of independent implementations, strong baselines, reproducible experiments, counterexamples, specification corrections, sensitivity laboratories and cross-domain relays. A failed hypothesis with localized evidence can be more useful than an unsupported success claim.
