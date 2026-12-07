@@ -37,4 +37,6 @@ Researchers and engineering teams are invited to contribute bounded experiments,
 
 Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence
 
+DOI: 10.5281/zenodo.24917690
+
 Keywords: Market Informetrics; Structural Intelligence; Growing Method Intelligence; Method Learning; Event Sentence Language; Normalization Intelligence; Metric Space; Two-Ways CCC; Differential Trees; Constrained Delta Evolution; Structural Localization; Iterative Falsification; Competitive Intelligence; Subject Intervention; Language Scaling; Method Transfer; Collective Learning.
